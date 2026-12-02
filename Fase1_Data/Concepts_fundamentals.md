@@ -19,6 +19,14 @@ The basic process is:
 
 Examples include spam detection, sales forecasting, and image classification.
 
+### Types of machine learning
+
+- **Supervised learning:** The model learns from examples that include the correct answers (labels).
+  - **Classification:** Predicts a category, such as whether an email is spam or not.
+  - **Regression:** Predicts a number, such as the price of a house based on other given information about it.
+- **Unsupervised learning:** The model looks for patterns in data without labeled answers. For example, it can group customers with similar behavior, or it can be used for recomendation algorithms.
+- **Reinforcement learning:** The model learns by trying actions and receiving rewards or penalties. For example, it can learn to play a game by practicing.
+
 ## Deep Learning (DL)
 
 **Deep Learning** is a part of machine learning that uses artificial neural networks with many layers.
